@@ -3,10 +3,10 @@ You are highly welcome to contribute improvements, new packages or plugins to th
 ## Obtaining Sources
 This project is obviously hosted on Github. To obtain the sources you need to clone the repository. You can use clients such as SourceTree or use the command line:
 ```bash
-git clone https://github.com/qaware/QAseuac.git
+git clone https://github.com/seu-as-code/seu-as-code.plugins.git
 ```
 
 ## Rules for commits and pull requests
-Please understand that not everyone will be granted commit privileges straight away. In this case you will have to fork QAseuac first, make your changes and issue a pull request.
+Please understand that not everyone will be granted commit privileges straight away. You will have to fork the SEU-as-Code Plugins repository, make your changes and issue a pull request.
 
 Even if you have commit privileges, please do not commit into the Master directly. Use branches for development and issue a pull request once you are finished.
