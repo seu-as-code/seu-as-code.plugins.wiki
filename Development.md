@@ -1,4 +1,4 @@
-## Developing
+## Language
 Most of the plugins are implemented in Groovy, currently against version 2.3.10. Technically, it is of course possible to implement a plugin in Java.
 
 The plugin code should be developed to be compatible with JDK6. The `sourceCompatibility` and the `targetCompatibility` are set to 1.6 by default.
